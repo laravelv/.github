@@ -20,16 +20,16 @@ Then open `http://localhost:8080` — run the suite with `v test tests/`.
 
 One repo per concern, extracted from the skeleton and versioned independently:
 
-| Repo | What it is |
-| ---- | ---------- |
-| [laravelv/validation](https://github.com/laravelv/validation) | Pipe-rule validation engine + custom-rule registry |
-| [laravelv/cache](https://github.com/laravelv/cache) | Memory, file, and tagged cache stores |
-| [laravelv/session](https://github.com/laravelv/session) | Session store |
-| [laravelv/filesystem](https://github.com/laravelv/filesystem) | Local-disk filesystem abstraction |
-| [laravelv/mail](https://github.com/laravelv/mail) | Mailables with log and SMTP drivers |
-| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | WebSocket broadcasting with channel authorization |
-| [laravelv/workflows](https://github.com/laravelv/workflows) | Durable, checkpointed multi-step workflows |
-| [laravelv/docs](https://github.com/laravelv/docs) | Docs site source (VitePress, GitHub Pages) |
+| Repo | Import | What it is |
+| ---- | ------ | ---------- |
+| [laravelv/validation](https://github.com/laravelv/validation) | `import laravelv.validation` | Pipe-rule validation engine + custom-rule registry |
+| [laravelv/cache](https://github.com/laravelv/cache) | `import laravelv.cache` | Memory, file, and tagged cache stores |
+| [laravelv/session](https://github.com/laravelv/session) | `import laravelv.session` | Session store |
+| [laravelv/filesystem](https://github.com/laravelv/filesystem) | `import laravelv.filesystem` | Local-disk filesystem abstraction |
+| [laravelv/mail](https://github.com/laravelv/mail) | `import laravelv.mail` | Mailables with log and SMTP drivers |
+| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | `import laravelv.broadcasting` | WebSocket broadcasting with channel authorization |
+| [laravelv/workflows](https://github.com/laravelv/workflows) | `import laravelv.workflows` | Durable, checkpointed multi-step workflows |
+| [laravelv/docs](https://github.com/laravelv/docs) | — (this site) | Docs site source (VitePress, GitHub Pages) |
 
 ## Layout convention
 
