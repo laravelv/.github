@@ -2,6 +2,8 @@
 
 A Laravel-inspired full-stack web framework for the [V programming language](https://vlang.io) — familiar structure, explicit container, no globals. Modeled on the official [Laravel Go](https://github.com/laravel/go) framework (`laravel/go` + `laravel/go-framework`).
 
+**Landing page: <https://laravelv.github.io> · Docs: <https://laravelv.github.io/docs>**
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/laravelv/laravel/main/installer.vsh -o installer.vsh
 v run installer.vsh my-app
