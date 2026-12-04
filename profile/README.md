@@ -44,4 +44,4 @@ top-level `models/` and `providers/`, `jobs/`, `events/`, `listeners/`,
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](https://github.com/laravelv/.github/blob/main/LICENSE).
