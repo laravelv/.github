@@ -1,0 +1,40 @@
+# Laravel V
+
+A Laravel-inspired full-stack web framework for the [V programming language](https://vlang.io) — familiar structure, explicit container, no globals. Modeled on the official [Laravel Go](https://github.com/laravel/go) framework (`laravel/go` + `laravel/go-framework`).
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/laravelv/laravel/main/install.sh | bash -s -- my-app
+cd my-app && v run .
+```
+
+Then open `http://localhost:8080` — run the suite with `v test tests/`.
+
+## Start here
+
+- 📖 **Docs site: <https://laravelv.github.io/docs>** — installation, lifecycle, routing, ORM, queues, auth, Inertia, testing, and the Laravel Go parity checklist.
+- 🚀 [laravelv/laravel](https://github.com/laravelv/laravel) — the application skeleton (`bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`).
+- 🧩 [laravelv/framework](https://github.com/laravelv/framework) — the reusable `laravel` module (container, router, ORM, validation, cache, auth, queues, …), consumed via `.vmodules/laravel`.
+- 📊 [laravelv/benchmark](https://github.com/laravelv/benchmark) — continuous Laravel V vs Laravel Go load benchmarks, same route, same load, same machine.
+
+## Packages
+
+One repo per concern, extracted from the skeleton and versioned independently:
+
+| Repo | What it is |
+| ---- | ---------- |
+| [laravelv/validation](https://github.com/laravelv/validation) | Pipe-rule validation engine + custom-rule registry |
+| [laravelv/cache](https://github.com/laravelv/cache) | Memory, file, and tagged cache stores |
+| [laravelv/session](https://github.com/laravelv/session) | Session store |
+| [laravelv/filesystem](https://github.com/laravelv/filesystem) | Local-disk filesystem abstraction |
+| [laravelv/mail](https://github.com/laravelv/mail) | Mailables with log and SMTP drivers |
+| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | WebSocket broadcasting with channel authorization |
+| [laravelv/workflows](https://github.com/laravelv/workflows) | Durable, checkpointed multi-step workflows |
+| [laravelv/docs](https://github.com/laravelv/docs) | Docs site source (VitePress, GitHub Pages) |
+
+## Layout convention
+
+Every Laravel V app maps 1:1 to Laravel Go: `main.v`, `bootstrap/app.v`
+(`options()`), `routes/web|api|channels.v`, `handlers/<res>/`,
+top-level `models/` and `providers/`, `jobs/`, `events/`, `listeners/`,
+`commands/`, `services/`, `database/{migrations,seeders,factories}`,
+`tests/feature/`. Pinned toolchain: stock V 0.5.2.
