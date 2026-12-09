@@ -5,7 +5,7 @@ A Laravel-inspired full-stack web framework for the [V programming language](htt
 **Landing page: <https://laravelv.github.io> · Docs: <https://laravelv.github.io/docs>**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/laravelv/laravel/main/installer.vsh -o installer.vsh
+curl -fsSL https://raw.githubusercontent.com/laravelv/skeleton/main/installer.vsh -o installer.vsh
 v run installer.vsh my-app
 cd my-app && v run .
 ```
@@ -15,8 +15,8 @@ Then open `http://localhost:8080` — run the suite with `v test tests/`.
 ## Start here
 
 - 📖 **Docs site: <https://laravelv.github.io/docs>** — installation, lifecycle, routing, ORM, queues, auth, Inertia, testing, and the Laravel Go parity checklist.
-- 🚀 [laravelv/laravel](https://github.com/laravelv/laravel) — the application skeleton (`bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`).
-- 🧩 [laravelv/framework](https://github.com/laravelv/framework) — the reusable `laravel` module (container, router, ORM, validation, cache, auth, queues, …), consumed via `.vmodules/laravel`.
+- 🚀 [laravelv/skeleton](https://github.com/laravelv/skeleton) — the application skeleton (`bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`).
+- 🧩 [laravelv/laravel](https://github.com/laravelv/laravel) — the reusable `laravel` module (container, router, ORM, validation, cache, auth, queues, …), consumed via `.vmodules/laravelv/laravel`.
 - 📊 [laravelv/benchmark](https://github.com/laravelv/benchmark) — continuous Laravel V vs Laravel Go load benchmarks, same route, same load, same machine.
 
 ## Packages
