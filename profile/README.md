@@ -32,7 +32,7 @@ One repo per concern, extracted from the skeleton and versioned independently:
 | [laravelv/session](https://github.com/laravelv/session) | `import laravelv.session` | Session store |
 | [laravelv/filesystem](https://github.com/laravelv/filesystem) | `import laravelv.filesystem` | Local-disk filesystem abstraction |
 | [laravelv/mail](https://github.com/laravelv/mail) | `import laravelv.mail` | Mailables with log and SMTP drivers |
-| [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | `import laravelv.broadcasting` | WebSocket broadcasting with channel authorization |
+| [laravelv/broadcast](https://github.com/laravelv/broadcast) | `import laravelv.broadcast` | WebSocket broadcasting with channel authorization |
 | [laravelv/workflows](https://github.com/laravelv/workflows) | `import laravelv.workflows` | Durable, checkpointed multi-step workflows |
 | [laravelv/fuse](https://github.com/laravelv/fuse) | `import laravelv.fuse` | Circuit breaker for queue jobs (failure windows, probe recovery, classifiers) |
 | [laravelv/docs](https://github.com/laravelv/docs) | — (this site) | Docs site source (VitePress, GitHub Pages) |
