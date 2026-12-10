@@ -12,11 +12,13 @@ cd my-app && v run .
 
 Then open `http://localhost:8080` — run the suite with `v test tests/`.
 
+Apps import the framework as `import laravelv.laravel`; VPM installs it (and its package dependencies) with `v install laravelv.laravel`.
+
 ## Start here
 
 - 📖 **Docs site: <https://laravelv.github.io/docs>** — installation, lifecycle, routing, ORM, queues, auth, Inertia, testing, and the Laravel Go parity checklist.
 - 🚀 [laravelv/skeleton](https://github.com/laravelv/skeleton) — the application skeleton (`bootstrap/`, `routes/`, `handlers/`, `models/`, `providers/`, `commands/`).
-- 🧩 [laravelv/laravel](https://github.com/laravelv/laravel) — the reusable `laravel` module (container, router, ORM, validation, cache, auth, queues, …), consumed via `.vmodules/laravelv/laravel`.
+- 🧩 [laravelv/laravel](https://github.com/laravelv/laravel) — the reusable `laravel` module (`import laravelv.laravel`: container, router, ORM, validation, cache, auth, queues, …), installed at `.vmodules/laravelv/laravel`.
 - 📊 [laravelv/benchmark](https://github.com/laravelv/benchmark) — continuous Laravel V vs Laravel Go load benchmarks, same route, same load, same machine.
 
 ## Packages
@@ -32,6 +34,7 @@ One repo per concern, extracted from the skeleton and versioned independently:
 | [laravelv/mail](https://github.com/laravelv/mail) | `import laravelv.mail` | Mailables with log and SMTP drivers |
 | [laravelv/broadcasting](https://github.com/laravelv/broadcasting) | `import laravelv.broadcasting` | WebSocket broadcasting with channel authorization |
 | [laravelv/workflows](https://github.com/laravelv/workflows) | `import laravelv.workflows` | Durable, checkpointed multi-step workflows |
+| [laravelv/fuse](https://github.com/laravelv/fuse) | `import laravelv.fuse` | Circuit breaker for queue jobs (failure windows, probe recovery, classifiers) |
 | [laravelv/docs](https://github.com/laravelv/docs) | — (this site) | Docs site source (VitePress, GitHub Pages) |
 
 ## Layout convention
