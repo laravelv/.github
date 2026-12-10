@@ -40,7 +40,7 @@ Every Laravel V app maps 1:1 to Laravel Go: `main.v`, `bootstrap/app.v`
 (`options()`), `routes/web|api|channels.v`, `handlers/<res>/`,
 top-level `models/` and `providers/`, `jobs/`, `events/`, `listeners/`,
 `commands/`, `services/`, `database/{migrations,seeders,factories}`,
-`tests/feature/`. Pinned toolchain: stock V 0.5.2.
+`tests/feature/`. Pinned toolchain: stock V 0.5.3.
 
 ## License
 
